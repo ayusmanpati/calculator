@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Calculator</title>
+		<link
+			rel="stylesheet"
+			href="style.css"
+		/>
+	</head>
+	<body>
+		<div class="calculator">
+			<!-- Display -->
+			<div
+				class="display"
+				id="display"
+			>
+				----
+			</div>
+
+			<!-- Buttons -->
+			<div class="buttons">
+				<button
+					class="btn clear"
+					id="clear"
+				>
+					AC
+				</button>
+
+				<button
+					class="btn backspace"
+					id="backspace"
+				>
+					<svg
+						viewBox="0 0 24 24"
+						width="22"
+						height="22"
+						aria-hidden="true"
+					>
+						<!-- Backspace shape -->
+						<path
+							d="M19 5H10.2c-.4 0-.8.2-1.1.5L4 12l5.1 6.5c.3.3.7.5 1.1.5H19c.6 0 1-.4 1-1V6c0-.6-.4-1-1-1Z"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linejoin="round"
+						/>
+						<!-- X mark (optically centered) -->
+						<path
+							d="M14 10l-3 3m0-3 3 3"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+						/>
+					</svg>
+				</button>
+				<button class="btn operator">÷</button>
+
+				<button class="btn number">7</button>
+				<button class="btn number">8</button>
+				<button class="btn number">9</button>
+				<button class="btn operator">×</button>
+
+				<button class="btn number">4</button>
+				<button class="btn number">5</button>
+				<button class="btn number">6</button>
+				<button class="btn operator">-</button>
+
+				<button class="btn number">1</button>
+				<button class="btn number">2</button>
+				<button class="btn number">3</button>
+				<button class="btn operator">+</button>
+
+				<button class="btn number zero">0</button>
+				<button
+					class="btn decimal"
+					id="decimal"
+				>
+					.
+				</button>
+				<button
+					class="btn equals"
+					id="equals"
+				>
+					=
+				</button>
+			</div>
+		</div>
+		<footer class="footer">
+			<p>© <span class="author">Ayusman Pati</span></p>
+		</footer>
+	</body>
+	<script
+		src="script.js"
+		defer
+	></script>
+</html>
